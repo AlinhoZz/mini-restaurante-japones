@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cardápio - Sakura Restaurante</title>
+    <link rel="stylesheet" href="css/styles.css">
+    <style>
+        
+        .menu-hero {
+            height: 60vh;
+            background: linear-gradient(rgba(0, 0, 0, 0.8), rgba(0, 0, 0, 0.8)), url('img/sushi-preparation.jpg');
+            background-size: cover;
+            background-position: center;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+        }
+        
+        .menu-categories {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 2rem;
+            margin: 3rem 0;
+        }
+        
+        .category-card {
+            background: var(--bg-secondary);
+            border-radius: 8px;
+            overflow: hidden;
+            border: 1px solid var(--border-color);
+            transition: transform 0.3s ease;
+        }
+        
+        .category-card:hover {
+            transform: translateY(-5px);
+        }
+        
+        .category-image {
+            width: 100%;
+            height: 200px;
+            object-fit: cover;
+        }
+        
+        .category-content {
+            padding: 1.5rem;
+        }
+        
+        .category-title {
+            font-family: 'Playfair Display', serif;
+            color: var(--accent-color);
+            margin-bottom: 0.5rem;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <nav>
+            <a href="index.html" class="logo">SAKURA</a>
+            <ul class="nav-links">
+                <li><a href="index.html">Início</a></li>
+                <li><a href="cardapio.html" class="active">Cardápio</a></li>
+                <li><a href="delivery.html">Delivery</a></li>
+                <li><a href="contato.html">Contato</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section class="menu-hero">
+            <div class="hero-content">
+                <h1>Nosso Cardápio</h1>
+                <p class="subtitle">Sabores Autênticos do Japão</p>
+            </div>
+        </section>
+
+        <section class="section">
+            <h2>Pratos Principais</h2>
+            <table class="menu-table">
+                <thead>
+                    <tr>
+                        <th>Prato</th>
+                        <th>Descrição</th>
+                        <th>Preço</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td><strong>Sashimi Premium</strong></td>
+                        <td>Seleção de peixes frescos: atum, salmão, peixe branco e polvo</td>
+                        <td class="price">R$ 89,00</td>
+                    </tr>
+                    <tr>
+                        <td><strong>Combo Sushi Tradicional</strong></td>
+                        <td>12 peças variadas com wasabi e gengibre</td>
+                        <td class="price">R$ 75,00</td>
+                    </tr>
+                    <tr>
+                        <td><strong>Ramen Tonkotsu</strong></td>
+                        <td>Caldo cremoso de osso de porco, chashu, ovo marinado e cebolinha</td>
+                        <td class="price">R$ 45,00</td>
+                    </tr>
+                    <tr>
+                        <td><strong>Tempurá Misto</strong></td>
+                        <td>Camarões e vegetais empanados em massa leve e crocante</td>
+                        <td class="price">R$ 52,00</td>
+                    </tr>
+                    <tr>
+                        <td><strong>Yakitori</strong></td>
+                        <td>Espetinhos de frango grelhados com molho tare especial</td>
+                        <td class="price">R$ 38,00</td>
+                    </tr>
+                    <tr>
+                        <td><strong>Chirashi Bowl</strong></td>
+                        <td>Sashimi variado sobre arroz temperado com vegetais</td>
+                        <td class="price">R$ 68,00</td>
+                    </tr>
+                </tbody>
+            </table>
+
+            <div class="chef-suggestions">
+                <h3>Sugestões do Chef Tanaka</h3>
+                <p><strong>Experiência Omakase:</strong> Deixe nosso chef criar uma jornada gastronômica única com os melhores ingredientes da temporada. Uma experiência de 8 pratos que varia conforme a disponibilidade dos ingredientes mais frescos.</p>
+                <p style="color: var(--accent-color); font-weight: 600; margin-top: 1rem;">R$ 180,00 por pessoa (mínimo 2 pessoas)</p>
+                <p style="margin-top: 1rem;"><em>Recomendamos reservar com antecedência para esta experiência especial.</em></p>
+            </div>
+
+            <div class="menu-categories">
+                <div class="category-card">
+                    <img src="img/sushi-platter.jpg" alt="Seleção de sushis" class="category-image">
+                    <div class="category-content">
+                        <h3 class="category-title">Sushis & Sashimis</h3>
+                        <p>Peixes frescos preparados com técnica tradicional</p>
+                    </div>
+                </div>
+                <div class="category-card">
+                    <img src="img/ramen-bowl.jpg" alt="Tigela de ramen" class="category-image">
+                    <div class="category-content">
+                        <h3 class="category-title">Ramen & Sopas</h3>
+                        <p>Caldos ricos e reconfortantes</p>
+                    </div>
+                </div>
+                <div class="category-card">
+                    <img src="img/tempura.jpg" alt="Tempurá de camarão" class="category-image">
+                    <div class="category-content">
+                        <h3 class="category-title">Pratos Quentes</h3>
+                        <p>Especialidades grelhadas e fritas</p>
+                    </div>
+                </div>
+            </div>
+
+            <p style="text-align: center; margin-top: 3rem;">
+                Para conhecer nossa carta completa de vinhos e saquês, visite 
+                <a href="https://www.sake.com.br" target="_blank" class="external-link">nossa parceira especializada</a>.
+            </p>
+        </section>
+    </main>
+
+</body>
+</html>

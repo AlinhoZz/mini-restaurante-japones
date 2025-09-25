@@ -1,0 +1,275 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Delivery - Sakura Restaurante</title>
+    <link rel="stylesheet" href="css/styles.css">
+    <style>
+        .delivery-hero {
+            height: 70vh;
+            background: linear-gradient(135deg, rgba(0, 0, 0, 0.8), rgba(139, 69, 19, 0.3)), url('img/sushi-platter.jpg');
+            background-size: cover;
+            background-position: center;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+            position: relative;
+        }
+        
+        .delivery-hero::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background: radial-gradient(circle at center, transparent 0%, rgba(0, 0, 0, 0.4) 100%);
+        }
+        
+        .delivery-hero .hero-content {
+            position: relative;
+            z-index: 2;
+        }
+        
+        .delivery-steps {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 2rem;
+            margin: 3rem 0;
+        }
+        
+        .step-card {
+            background: var(--bg-secondary);
+            border-radius: 12px;
+            padding: 2rem;
+            text-align: center;
+            border: 1px solid var(--border-color);
+            transition: all 0.3s ease;
+            position: relative;
+            overflow: hidden;
+        }
+        
+        .step-card::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            height: 4px;
+            background: linear-gradient(90deg, var(--accent-color), #ff6b35);
+        }
+        
+        .step-card:hover {
+            transform: translateY(-8px);
+            box-shadow: 0 20px 40px rgba(0, 0, 0, 0.3);
+        }
+        
+        .step-number {
+            display: inline-block;
+            width: 60px;
+            height: 60px;
+            background: linear-gradient(135deg, var(--accent-color), #ff6b35);
+            color: var(--bg-primary);
+            border-radius: 50%;
+            line-height: 60px;
+            font-size: 1.5rem;
+            font-weight: bold;
+            margin-bottom: 1rem;
+        }
+        
+        .delivery-zones {
+            background: var(--bg-secondary);
+            border-radius: 12px;
+            padding: 2rem;
+            margin: 3rem 0;
+            border: 1px solid var(--border-color);
+        }
+        
+        .zone-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 1.5rem;
+            margin-top: 1.5rem;
+        }
+        
+        .zone-item {
+            background: var(--bg-primary);
+            padding: 1rem;
+            border-radius: 8px;
+            border-left: 4px solid var(--accent-color);
+        }
+        
+        .promo-banner {
+            background: linear-gradient(135deg, var(--accent-color), #ff6b35);
+            color: var(--bg-primary);
+            padding: 2rem;
+            border-radius: 12px;
+            text-align: center;
+            margin: 3rem 0;
+            position: relative;
+            overflow: hidden;
+        }
+        
+        .promo-banner::before {
+            content: '🍱';
+            position: absolute;
+            top: -20px;
+            right: -20px;
+            font-size: 8rem;
+            opacity: 0.1;
+        }
+        
+        .contact-buttons {
+            display: flex;
+            gap: 1rem;
+            justify-content: center;
+            flex-wrap: wrap;
+            margin: 2rem 0;
+        }
+        
+        .contact-btn {
+            display: inline-flex;
+            align-items: center;
+            gap: 0.5rem;
+            padding: 1rem 2rem;
+            background: var(--accent-color);
+            color: var(--bg-primary);
+            text-decoration: none;
+            border-radius: 8px;
+            font-weight: 600;
+            transition: all 0.3s ease;
+        }
+        
+        .contact-btn:hover {
+            background: #ff6b35;
+            transform: translateY(-2px);
+            box-shadow: 0 10px 20px rgba(0, 0, 0, 0.2);
+        }
+        
+        .whatsapp-btn {
+            background: #25D366;
+        }
+        
+        .whatsapp-btn:hover {
+            background: #128C7E;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <nav>
+            <a href="index.html" class="logo">SAKURA</a>
+            <ul class="nav-links">
+                <li><a href="index.html">Início</a></li>
+                <li><a href="cardapio.html">Cardápio</a></li>
+                <li><a href="delivery.html" class="active">Delivery</a></li>
+                <li><a href="contato.html">Contato</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section class="delivery-hero">
+            <div class="hero-content">
+                <h1 style="font-size: 3.5rem; margin-bottom: 1rem;">Delivery Sakura</h1>
+                <p class="subtitle" style="font-size: 1.3rem;">Sabores Autênticos na Comodidade da Sua Casa</p>
+                <p style="margin-top: 1rem; font-size: 1.1rem; opacity: 0.9;">Entregamos em toda região metropolitana do Recife</p>
+            </div>
+        </section>
+
+        <section class="section">
+            <div class="promo-banner">
+                <h2 style="margin-bottom: 1rem; font-size: 2rem;">🎌 Promoção Especial Delivery</h2>
+                <p style="font-size: 1.2rem; margin-bottom: 1rem;">Frete GRÁTIS em pedidos acima de R$ 80,00</p>
+                <p style="font-size: 1rem; opacity: 0.9;">Válido para toda região metropolitana do Recife</p>
+            </div>
+
+            <h2 style="text-align: center; margin-bottom: 2rem;">Como Fazer Seu Pedido</h2>
+            <div class="delivery-steps">
+                <div class="step-card">
+                    <div class="step-number">1</div>
+                    <h3>Escolha seus Pratos</h3>
+                    <p>Navegue pelo nosso cardápio online e selecione suas especialidades japonesas favoritas</p>
+                </div>
+                <div class="step-card">
+                    <div class="step-number">2</div>
+                    <h3>Entre em Contato</h3>
+                    <p>Ligue ou envie mensagem pelo WhatsApp com sua seleção e endereço de entrega</p>
+                </div>
+                <div class="step-card">
+                    <div class="step-number">3</div>
+                    <h3>Confirme o Pedido</h3>
+                    <p>Nossa equipe confirmará os itens, valor total e tempo estimado de entrega</p>
+                </div>
+                <div class="step-card">
+                    <div class="step-number">4</div>
+                    <h3>Receba em Casa</h3>
+                    <p>Aguarde confortavelmente enquanto preparamos e entregamos seu pedido fresquinho</p>
+                </div>
+            </div>
+
+            <div class="contact-buttons">
+                <a href="tel:+5581991108271" class="contact-btn">
+                    📞 (81) 99110-8271
+                </a>
+                <a href="https://wa.me/5581991108271" class="contact-btn whatsapp-btn" target="_blank">
+                    💬 WhatsApp
+                </a>
+            </div>
+
+            <div class="delivery-zones">
+                <h3 style="text-align: center; margin-bottom: 1rem; color: var(--accent-color);">Áreas de Entrega</h3>
+                <div class="zone-grid">
+                    <div class="zone-item">
+                        <h4>Zona Central</h4>
+                        <p><strong>Taxa:</strong> Grátis</p>
+                        <p><strong>Tempo:</strong> 30-45min</p>
+                        <small>Boa Viagem, Pina, Recife Antigo</small>
+                    </div>
+                    <div class="zone-item">
+                        <h4>Zona Norte</h4>
+                        <p><strong>Taxa:</strong> R$ 5,00</p>
+                        <p><strong>Tempo:</strong> 40-55min</p>
+                        <small>Casa Amarela, Apipucos, Poço</small>
+                    </div>
+                    <div class="zone-item">
+                        <h4>Zona Sul</h4>
+                        <p><strong>Taxa:</strong> R$ 8,00</p>
+                        <p><strong>Tempo:</strong> 45-60min</p>
+                        <small>Imbiribeira, Ipsep, Cohab</small>
+                    </div>
+                    <div class="zone-item">
+                        <h4>Zona Oeste</h4>
+                        <p><strong>Taxa:</strong> R$ 10,00</p>
+                        <p><strong>Tempo:</strong> 50-65min</p>
+                        <small>Cidade Universitária, Várzea</small>
+                    </div>
+                </div>
+            </div>
+
+            <div class="contact-card" style="margin-top: 3rem; background: var(--bg-secondary); border-radius: 12px;">
+                <h3 style="color: var(--accent-color);">Informações Importantes</h3>
+                <ul style="line-height: 2; color: var(--text-secondary); list-style: none; padding: 0;">
+                    <li style="padding: 0.5rem 0; border-bottom: 1px solid var(--border-color);">
+                        <strong style="color: var(--accent-color);">⏰ Horário de Delivery:</strong> Terça a Domingo, 18h às 22h30
+                    </li>
+                    <li style="padding: 0.5rem 0; border-bottom: 1px solid var(--border-color);">
+                        <strong style="color: var(--accent-color);">💳 Formas de Pagamento:</strong> Dinheiro, Cartão (débito/crédito), PIX
+                    </li>
+                    <li style="padding: 0.5rem 0; border-bottom: 1px solid var(--border-color);">
+                        <strong style="color: var(--accent-color);">📦 Pedido Mínimo:</strong> R$ 35,00 para delivery
+                    </li>
+                    <li style="padding: 0.5rem 0; border-bottom: 1px solid var(--border-color);">
+                        <strong style="color: var(--accent-color);">🍱 Embalagem:</strong> Eco-friendly, mantém temperatura e frescor
+                    </li>
+                    <li style="padding: 0.5rem 0;">
+                        <strong style="color: var(--accent-color);">🎌 Garantia:</strong> Satisfação total ou reposição do pedido
+                    </li>
+                </ul>
+            </div>
+        </section>
+    </main>
+</body>
+</html>
