@@ -219,11 +219,12 @@ nav {
   animation: fadeInUp 1s ease-out 0.3s both;
 }
 
-.scroll-indicator {
+.hero .scroll-indicator {
   position: absolute;
-  bottom: 2rem;
-  left: 50%;
-  transform: translateX(-50%);
+  inset: auto 0 2rem 0;   
+  width: max-content;
+  margin: 0 auto;
+  text-align: center;
   color: var(--text-muted);
   font-size: 0.9rem;
   letter-spacing: 1px;
